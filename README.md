@@ -1,4 +1,5 @@
-#Weather Prediction
+# Weather Prediction
+
 This project focuses on developing a supervised machine learning model to predict weather conditions using historical Seattle weather data collected between 2012 and 2015.
 The dataset contains 1,461 observations, including precipitation, maximum temperature, minimum temperature and wind speed. The model classifies weather conditions into five categories: rain, sun, fog, drizzle and snow.
 The project demonstrates an end-to-end machine learning workflow, including exploratory data analysis, data preprocessing, feature selection, label encoding, feature scaling, model training, hyperparameter optimisation and performance evaluation.
@@ -16,5 +17,5 @@ An XGBoost Classifier is implemented alongside Random Oversampling to address cl
 •	Confusion matrix visualisation.
 •	Comparison of original and improved model recall scores.
 
-#Technologies Used
+# Technologies Used
 Python, Pandas, Matplotlib, Scikit-learn, XGBoost, Imbalanced-learn and Jupyter Notebook.
